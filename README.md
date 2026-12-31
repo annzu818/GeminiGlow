@@ -12,11 +12,11 @@
   <p>
     <img src="https://img.shields.io/badge/Minecraft-26.3-52a535?style=for-the-badge" alt="Minecraft 26.3" />
     <img src="https://img.shields.io/badge/Loader-Iris%20Exclusive-7b68ee?style=for-the-badge" alt="Iris Exclusive" />
-    <a href="https://modrinth.com/shader/geminiglow">
+    <a href="https://modrinth.com/shader/geminiglow-shader-pack/">
       <img src="https://img.shields.io/badge/Download-Modrinth-1bd96a?style=for-the-badge&logo=modrinth&logoColor=white" alt="Modrinth" />
     </a>
     <a href="./LICENSE.txt">
-      <img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-gray?style=for-the-badge" alt="License" />
+      <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License" />
     </a>
   </p>
 
@@ -31,7 +31,7 @@
 
 ## 🇺🇸 English
 
-**GeminiGlow** is a lightweight, atmospheric **Iris-exclusive** shader pack for Minecraft Java Edition.  
+**GeminiGlow** is a lightweight, atmospheric **Iris-exclusive** shader pack for Minecraft Java Edition by **acl403**.  
 Designed to keep vanilla playability clean and crisp while elevating atmosphere, it leverages Iris-specific optimizations (reduced-resolution effects, quarter-res bloom, conditional shadow pass skipping) alongside a suite of toggleable visual gimmicks.
 
 > [!WARNING]
@@ -69,7 +69,7 @@ Designed to keep vanilla playability clean and crisp while elevating atmosphere,
 ### 📥 Installation
 
 1. Install **[Iris Shaders](https://modrinth.com/mod/iris)** for **Minecraft 26.3**.
-2. Download the latest release `.zip` from **[Modrinth](https://modrinth.com/shader/geminiglow)** or the **[Releases](https://github.com/YOUR_USERNAME/GeminiGlow/releases)** page.
+2. Download the latest release `.zip` from **[Modrinth](https://modrinth.com/shader/geminiglow-shader-pack/)** or the **[Releases](https://github.com/acl403/GeminiGlow/releases)** page.
 3. Place the `.zip` file directly into `.minecraft/shaderpacks` (**do not unzip it**).
 4. In-game, go to **Options → Video Settings → Shader Packs**, select **GeminiGlow**, and click **Apply**.
 
@@ -84,11 +84,11 @@ Designed to keep vanilla playability clean and crisp while elevating atmosphere,
 
 ### 🐛 Bug Reports & Feedback
 
-Found a visual bug or have a suggestion? Feel free to open an **[Issue](https://github.com/YOUR_USERNAME/GeminiGlow/issues)** with your Minecraft version, Iris version, GPU model, and a screenshot if possible.
+Found a visual bug or have a suggestion? Feel free to open an **[Issue](https://github.com/acl403/GeminiGlow/issues)** with your Minecraft version, Iris version, GPU model, and a screenshot if possible.
 
 ### 📄 License
 
-See [`LICENSE.txt`](./LICENSE.txt) for full terms.
+This project is licensed under the **MIT License** — see [`LICENSE.txt`](./LICENSE.txt) for details.
 
 ---
 
@@ -96,7 +96,7 @@ See [`LICENSE.txt`](./LICENSE.txt) for full terms.
 
 ## 🇯🇵 日本語
 
-**GeminiGlow** は、軽量さと高い没入感の両立を目指して制作した **Iris 専用** の Minecraft シェーダーパックです。  
+**GeminiGlow** は、軽量さと高い没入感の両立を目指して制作した **Iris 専用** の Minecraft シェーダーパックです（制作：**acl403**）。  
 バニラの遊びやすさを損なわずに、自然で美しい空・水・影・天候表現を楽しめるほか、設定画面から個別にオン／オフできる独自ギミックを多数搭載しています。
 
 > [!WARNING]
@@ -125,7 +125,7 @@ See [`LICENSE.txt`](./LICENSE.txt) for full terms.
 ### 📥 導入方法
 
 1. **Minecraft 26.3** 向けの **[Iris Shaders](https://modrinth.com/mod/iris)** を導入します。
-2. **[Modrinth](https://modrinth.com/shader/geminiglow)** または **[Releases](https://github.com/YOUR_USERNAME/GeminiGlow/releases)** から最新の `.zip` ファイルをダウンロードします。
+2. **[Modrinth](https://modrinth.com/shader/geminiglow-shader-pack/)** または **[Releases](https://github.com/acl403/GeminiGlow/releases)** から最新の `.zip` ファイルをダウンロードします。
 3. ダウンロードした `.zip` ファイルは**解凍せず**、そのまま `.minecraft/shaderpacks` フォルダへ入れます。
 4. Minecraft を起動し、**設定 → ビデオ設定 → シェーダーパック** から **GeminiGlow** を選んで **適用** をクリックします。
 
@@ -140,14 +140,14 @@ See [`LICENSE.txt`](./LICENSE.txt) for full terms.
 
 ### 🐛 不具合報告・フィードバック
 
-描画の不具合やご要望がありましたら、**[Issues](https://github.com/YOUR_USERNAME/GeminiGlow/issues)** からお気軽にご報告ください（Minecraft バージョン・Iris バージョン・GPU名・スクリーンショットがあると助かります）。
+描画の不具合やご要望がありましたら、**[Issues](https://github.com/acl403/GeminiGlow/issues)** からお気軽にご報告ください（Minecraft バージョン・Iris バージョン・GPU名・スクリーンショットがあると助かります）。
 
 ### 📄 ライセンス
 
-利用条件の詳細は [`LICENSE.txt`](./LICENSE.txt) をご確認ください。
+本プロジェクトは **MIT License** の下で公開されています。詳細は [`LICENSE.txt`](./LICENSE.txt) をご確認ください。
 
 ---
 
 <div align="center">
-  <sub>Made with ✨ for Minecraft 26.3 & Iris Shaders</sub>
+  <sub>Made by <strong>acl403</strong> for Minecraft 26.3 & Iris Shaders</sub>
 </div>
