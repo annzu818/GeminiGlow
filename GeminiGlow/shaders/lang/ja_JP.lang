@@ -1,0 +1,86 @@
+# プリセット名
+profile.LOW=軽量
+profile.MEDIUM=標準（おすすめ）
+profile.HIGH=高画質
+profile.comment=PCの性能に合わせて影・雲・ブルーム・演出を一括設定します。
+
+# サブメニュー名
+screen.SHADOWS=影の設定
+screen.SKY=空と雲の設定
+screen.WAVING=草木・水の揺れ
+screen.EFFECTS=ブルーム・演出
+screen.SPECIAL=独自ギミック設定
+
+# 影の設定
+option.ENABLE_SHADOWS=リアルタイム影
+option.ENABLE_SHADOWS.comment=オフにすると影描画そのものをスキップし、FPSが大幅に上がります。
+option.shadowMapResolution=影の解像度
+option.shadowMapResolution.comment=高いほど影の輪郭がくっきりしますが、動作が重くなります。
+option.shadowDistance=影の描画距離
+option.shadowDistance.comment=プレイヤーから何ブロック先まで影を描くかを設定します。
+option.SHADOW_BRIGHTNESS=影の明るさ
+option.SHADOW_BRIGHTNESS.comment=小さいほど濃い影に、大きいほど柔らかい明るい影になります。
+option.ENABLE_CLOUD_SHADOWS=雲の影の移動
+option.ENABLE_CLOUD_SHADOWS.comment=空の雲の動きに合わせて地面に柔らかな雲の影を落とします。
+option.ENABLE_SSAO=接触部分の濃い影
+option.ENABLE_SSAO.comment=ブロックの角や接地面・室内の隅に立体的な環境遮蔽影を追加します。
+option.SHADOW_ENTITIES=モブ・プレイヤーの影
+option.SHADOW_ENTITIES.comment=オフにするとモブが多い牧場や拠点で動作が軽くなります。
+option.SHADOW_BLOCK_ENTITIES=チェスト・看板の影
+option.SHADOW_BLOCK_ENTITIES.comment=オフにするとチェストや看板・額縁が多い拠点でのカクつきを大きく減らせます。
+
+# 空・雲の設定
+option.ENABLE_CLOUDS=カスタム雲
+option.ENABLE_CLOUDS.comment=空に浮かぶふわふわの雲の表示を切り替えます。
+option.CLOUD_AMOUNT=雲の量
+option.CLOUD_AMOUNT.comment=晴天時の雲の多さを調整します（0で快晴、10で曇りがち）。
+value.CLOUD_AMOUNT.0=0（快晴）
+value.CLOUD_AMOUNT.5=5（標準）
+value.CLOUD_AMOUNT.10=10（多い）
+option.ENABLE_MILKY_WAY=天の川
+option.ENABLE_MILKY_WAY.comment=晴れた夜空に星雲状の天の川の帯を描画します。
+
+# 揺れの設定
+option.WAVING_STRENGTH=揺れの強さ
+option.WAVING_STRENGTH.comment=草花・葉っぱ・竹・水面の揺れ幅を調整します。
+value.WAVING_STRENGTH.0.0=オフ
+value.WAVING_STRENGTH.0.5=弱め
+value.WAVING_STRENGTH.1.0=標準
+value.WAVING_STRENGTH.1.5=強め
+value.WAVING_STRENGTH.2.0=強風
+
+# ブルーム・演出設定
+option.ENABLE_BLOOM=ブルーム効果
+option.ENABLE_BLOOM.comment=松明・ランタン・溶岩・太陽などの強い光をふわっとにじませます（1/4解像度高速処理）。
+option.BLOOM_STRENGTH=ブルームの強さ
+option.BLOOM_STRENGTH.comment=光のにじみの強さを調整します。
+value.BLOOM_STRENGTH.0.5=弱め
+value.BLOOM_STRENGTH.1.0=標準
+value.BLOOM_STRENGTH.1.5=強め
+value.BLOOM_STRENGTH.2.0=とても強い
+option.ENABLE_GODRAYS=薄明光線（ゴッドレイ）
+option.ENABLE_GODRAYS.comment=雲や木々・竹林の隙間から太陽光が筋状に差し込みます（1/2解像度高速処理）。
+option.ENABLE_INDIRECT_LIGHT=色付き間接光
+option.ENABLE_INDIRECT_LIGHT.comment=赤いブロックや青い光源などの鮮やかな色が周囲の壁や床に反射します。
+option.ENABLE_AUTO_EXPOSURE=屋内外の自動露出
+option.ENABLE_AUTO_EXPOSURE.comment=建物や洞窟に入った際の明暗順応を滑らかに調整します。
+option.ENABLE_RAIN_LENS=雨天時のレンズ汚れ
+option.ENABLE_RAIN_LENS.comment=雨の日に画面へ雨粒や水膜の屈折を表示します。
+option.ENABLE_CHROMATIC_ABERRATION=画面端の色収差
+option.ENABLE_CHROMATIC_ABERRATION.comment=高速移動やポータル付近で画面端にわずかな色ズレを加えます。
+
+# 独自ギミック設定
+option.ENABLE_BIOLUM_FIREFLIES=夜の光る植物＆3Dホタル
+option.ENABLE_BIOLUM_FIREFLIES.comment=夜になると花やキノコが淡く発光し、周囲に立体的なホタルが舞います。
+option.ENABLE_PLANET_SKY=異世界スカイ（環の惑星＆流れ星）
+option.ENABLE_PLANET_SKY.comment=空に満ち欠けする巨大な環付き惑星と、夜の流れ星を追加します。
+option.ENABLE_SPEED_LINES=疾走・エリトラ放射ブラー
+option.ENABLE_SPEED_LINES.comment=高速移動やエリトラ滑空時に中心から外側へ広がる放射ブラーをかけます。
+option.ENABLE_CAVE_HEARTBEAT=洞窟の心拍サバイバル演出
+option.ENABLE_CAVE_HEARTBEAT.comment=光源のない暗い洞窟にいると視界が心拍のように脈打ち、緊張感を演出します。
+option.ENABLE_ENERGY_PULSE=生きたエネルギー脈動
+option.ENABLE_ENERGY_PULSE.comment=レッドストーン・スカルク・アメジストなどに光のウェーブを走らせます。
+option.ENABLE_GRAVITY_LENS=ポータル空間ゆがみ
+option.ENABLE_GRAVITY_LENS.comment=ネザーポータルやエンドポータルの周囲の景色を重力レンズ風に歪ませます。
+option.ENABLE_THERMO=望遠鏡サーモグラフィー
+option.ENABLE_THERMO.comment=Fキーで望遠鏡を左手に持ち替えて覗くと熱源探知モードに切り替わります。
