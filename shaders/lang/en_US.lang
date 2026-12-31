@@ -1,0 +1,86 @@
+# Profiles
+profile.LOW=Low
+profile.MEDIUM=Medium (Recommended)
+profile.HIGH=High
+profile.comment=Adjusts shadows, clouds, bloom, and effects all at once to match your PC's performance.
+
+# Sub-screens
+screen.SHADOWS=Shadow Settings
+screen.SKY=Sky & Clouds
+screen.WAVING=Waving Plants & Water
+screen.EFFECTS=Bloom & Post-Processing
+screen.SPECIAL=Unique Gimmicks
+
+# Shadow Settings
+option.ENABLE_SHADOWS=Real-time Shadows
+option.ENABLE_SHADOWS.comment=Disabling this skips the shadow pass entirely for a major FPS boost.
+option.shadowMapResolution=Shadow Resolution
+option.shadowMapResolution.comment=Higher values produce sharper shadow edges at the cost of performance.
+option.shadowDistance=Shadow Distance
+option.shadowDistance.comment=Sets how many blocks away from the player shadows are rendered.
+option.SHADOW_BRIGHTNESS=Shadow Brightness
+option.SHADOW_BRIGHTNESS.comment=Lower values create deeper shadows; higher values make shadows softer and brighter.
+option.ENABLE_CLOUD_SHADOWS=Cloud Shadows
+option.ENABLE_CLOUD_SHADOWS.comment=Casts soft moving shadows on the ground synced with clouds in the sky.
+option.ENABLE_SSAO=Contact Shadows (SSAO)
+option.ENABLE_SSAO.comment=Adds subtle ambient occlusion shadows in corners, crevices, and block contact areas.
+option.SHADOW_ENTITIES=Entity Shadows
+option.SHADOW_ENTITIES.comment=Disabling this improves performance around farms and bases with many mobs.
+option.SHADOW_BLOCK_ENTITIES=Block Entity Shadows
+option.SHADOW_BLOCK_ENTITIES.comment=Disabling this significantly reduces stutter in bases with many chests, signs, and item frames.
+
+# Sky & Clouds
+option.ENABLE_CLOUDS=Custom Clouds
+option.ENABLE_CLOUDS.comment=Toggles soft procedural clouds in the sky.
+option.CLOUD_AMOUNT=Cloud Coverage
+option.CLOUD_AMOUNT.comment=Adjusts cloud density in clear weather (0 = clear sky, 10 = overcast).
+value.CLOUD_AMOUNT.0=0 (Clear)
+value.CLOUD_AMOUNT.5=5 (Default)
+value.CLOUD_AMOUNT.10=10 (Dense)
+option.ENABLE_MILKY_WAY=Milky Way
+option.ENABLE_MILKY_WAY.comment=Adds a starry Milky Way band across clear night skies.
+
+# Waving Settings
+option.WAVING_STRENGTH=Waving Strength
+option.WAVING_STRENGTH.comment=Controls how strongly grass, flowers, leaves, bamboo, and water sway.
+value.WAVING_STRENGTH.0.0=Off
+value.WAVING_STRENGTH.0.5=Low
+value.WAVING_STRENGTH.1.0=Default
+value.WAVING_STRENGTH.1.5=High
+value.WAVING_STRENGTH.2.0=Storm
+
+# Bloom & Post-Processing
+option.ENABLE_BLOOM=Bloom
+option.ENABLE_BLOOM.comment=Adds a soft glow around bright light sources like torches, lanterns, lava, and the sun (quarter-res fast pass).
+option.BLOOM_STRENGTH=Bloom Strength
+option.BLOOM_STRENGTH.comment=Adjusts the intensity of the bloom glow.
+value.BLOOM_STRENGTH.0.5=Low
+value.BLOOM_STRENGTH.1.0=Default
+value.BLOOM_STRENGTH.1.5=High
+value.BLOOM_STRENGTH.2.0=Very High
+option.ENABLE_GODRAYS=Godrays (Crepuscular Rays)
+option.ENABLE_GODRAYS.comment=Casts shafts of sunlight through clouds, trees, and bamboo forests (half-res fast pass).
+option.ENABLE_INDIRECT_LIGHT=Colored Indirect Lighting
+option.ENABLE_INDIRECT_LIGHT.comment=Bounces vibrant colors from nearby blocks and lights onto surrounding surfaces.
+option.ENABLE_AUTO_EXPOSURE=Auto Exposure
+option.ENABLE_AUTO_EXPOSURE.comment=Smoothly adapts screen brightness when moving between indoors, caves, and outdoors.
+option.ENABLE_RAIN_LENS=Raindrop Lens Effect
+option.ENABLE_RAIN_LENS.comment=Displays refracting raindrops on the camera when looking up outdoors in the rain.
+option.ENABLE_CHROMATIC_ABERRATION=Chromatic Aberration
+option.ENABLE_CHROMATIC_ABERRATION.comment=Adds subtle RGB edge separation during high-speed movement and near portals.
+
+# Unique Gimmicks
+option.ENABLE_BIOLUM_FIREFLIES=Bioluminescent Plants & 3D Fireflies
+option.ENABLE_BIOLUM_FIREFLIES.comment=Makes flowers and mushrooms softly glow at night while 3D fireflies drift outdoors.
+option.ENABLE_PLANET_SKY=Alien Sky (Ringed Planet & Meteors)
+option.ENABLE_PLANET_SKY.comment=Adds a giant ringed planet with phases and shooting stars to the sky.
+option.ENABLE_SPEED_LINES=Sprint & Elytra Radial Blur
+option.ENABLE_SPEED_LINES.comment=Applies a smooth radial motion blur toward the edges of the screen at high speeds.
+option.ENABLE_CAVE_HEARTBEAT=Cave Heartbeat Immersion
+option.ENABLE_CAVE_HEARTBEAT.comment=Adds a subtle heartbeat vignette and desaturation in pitch-dark caves without light sources.
+option.ENABLE_ENERGY_PULSE=Living Energy Pulse
+option.ENABLE_ENERGY_PULSE.comment=Sends pulsing waves of light across redstone, sculk, and amethyst blocks.
+option.ENABLE_GRAVITY_LENS=Portal Gravitational Distortion
+option.ENABLE_GRAVITY_LENS.comment=Warps space around Nether and End portals like a gravitational lens.
+option.ENABLE_THERMO=Spyglass Thermography
+option.ENABLE_THERMO.comment=Hold a spyglass in your offhand (F key) and zoom in to activate thermal vision mode.
