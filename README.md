@@ -69,7 +69,7 @@ Designed to keep vanilla playability clean and crisp while elevating atmosphere,
 ### 📥 Installation
 
 1. Install **[Iris Shaders](https://modrinth.com/mod/iris)** for **Minecraft 26.3**.
-2. Download the latest release `.zip` from **[Modrinth](https://modrinth.com/shader/geminiglow-shader-pack/)** or the **[Releases](https://github.com/acl403/GeminiGlow/releases)** page.
+2. Download the latest release `.zip` from **[Modrinth](https://modrinth.com/shader/geminiglow-shader-pack/)** or the **[Releases](https://github.com/annzu818/GeminiGlow/releases)** page.
 3. Place the `.zip` file directly into `.minecraft/shaderpacks` (**do not unzip it**).
 4. In-game, go to **Options → Video Settings → Shader Packs**, select **GeminiGlow**, and click **Apply**.
 
@@ -84,7 +84,7 @@ Designed to keep vanilla playability clean and crisp while elevating atmosphere,
 
 ### 🐛 Bug Reports & Feedback
 
-Found a visual bug or have a suggestion? Feel free to open an **[Issue](https://github.com/acl403/GeminiGlow/issues)** with your Minecraft version, Iris version, GPU model, and a screenshot if possible.
+Found a visual bug or have a suggestion? Feel free to open an **[Issue](https://github.com/annzu818/GeminiGlow/issues)** with your Minecraft version, Iris version, GPU model, and a screenshot if possible.
 
 ### 📄 License
 
@@ -125,7 +125,7 @@ This project is licensed under the **MIT License** — see [`LICENSE.txt`](./LIC
 ### 📥 導入方法
 
 1. **Minecraft 26.3** 向けの **[Iris Shaders](https://modrinth.com/mod/iris)** を導入します。
-2. **[Modrinth](https://modrinth.com/shader/geminiglow-shader-pack/)** または **[Releases](https://github.com/acl403/GeminiGlow/releases)** から最新の `.zip` ファイルをダウンロードします。
+2. **[Modrinth](https://modrinth.com/shader/geminiglow-shader-pack/)** または **[Releases](https://github.com/annzu818/GeminiGlow/releases)** から最新の `.zip` ファイルをダウンロードします。
 3. ダウンロードした `.zip` ファイルは**解凍せず**、そのまま `.minecraft/shaderpacks` フォルダへ入れます。
 4. Minecraft を起動し、**設定 → ビデオ設定 → シェーダーパック** から **GeminiGlow** を選んで **適用** をクリックします。
 
@@ -140,7 +140,7 @@ This project is licensed under the **MIT License** — see [`LICENSE.txt`](./LIC
 
 ### 🐛 不具合報告・フィードバック
 
-描画の不具合やご要望がありましたら、**[Issues](https://github.com/acl403/GeminiGlow/issues)** からお気軽にご報告ください（Minecraft バージョン・Iris バージョン・GPU名・スクリーンショットがあると助かります）。
+描画の不具合やご要望がありましたら、**[Issues](https://github.com/annzu818/GeminiGlow/issues)** からお気軽にご報告ください（Minecraft バージョン・Iris バージョン・GPU名・スクリーンショットがあると助かります）。
 
 ### 📄 ライセンス
 
