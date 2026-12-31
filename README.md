@@ -88,7 +88,7 @@ Found a visual bug or have a suggestion? Feel free to open an **[Issue](https://
 
 ### 📄 License
 
-This project is licensed under the **MIT License** — see [`LICENSE.txt`](./LICENSE.txt) for details.
+This project is licensed under the **MIT License** — see [`LICENSE`](./LICENSE) for details.
 
 ---
 
@@ -144,7 +144,7 @@ This project is licensed under the **MIT License** — see [`LICENSE.txt`](./LIC
 
 ### 📄 ライセンス
 
-本プロジェクトは **MIT License** の下で公開されています。詳細は [`LICENSE.txt`](/LICENSE.txt) をご確認ください。
+本プロジェクトは **MIT License** の下で公開されています。詳細は [`LICENSE`](./LICENSE) をご確認ください。
 
 ---
 
